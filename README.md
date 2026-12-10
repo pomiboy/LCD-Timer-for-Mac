@@ -5,7 +5,7 @@
 <h1 align="center">LCD Timer for Mac</h1>
 
 <p align="center">
-  오래된 전자기기의 LCD 화면처럼 생긴 미니멀한 macOS 타이머 앱
+  미니멀한 LCD 타이머 앱
 </p>
 
 <p align="center">
@@ -20,7 +20,6 @@
   - 1시간을 넘게 설정하면 **시.분.초** (`1.30.00`), 최대 9시간 59분 59초
 - **종료 알림**: 0이 되면 소리가 나고 숫자가 깜빡여요.
 - **항상 위에 표시**: 다른 창 위에 띄워 둘 수 있어요.
-- 외부 라이브러리 없이 SwiftUI만으로 만들었어요.
 
 <p align="center">
   <img src="docs/screenshot-hours.png" width="720" alt="1시간이 넘는 타이머">
@@ -65,28 +64,7 @@ git pull
 | 창 이동 | 틀의 빈 곳을 잡고 끌기 |
 | 종료 | <kbd>⌘</kbd> <kbd>Q</kbd> |
 
-## 개발
 
-```sh
-swift build        # 빌드
-swift run          # 실행
-swift test         # 테스트
-```
-
-Xcode에서 `Package.swift`를 열어 편집하고 실행할 수도 있어요.
-
-| 파일 | 역할 |
-|---|---|
-| `LCDTimerApp.swift` | 앱 진입점, 테두리 없는 타이머 창 생성 |
-| `TimerModel.swift` | 남은 시간 계산, 시작/정지/리셋, 표시 형식 |
-| `ContentView.swift` | 전체 배치와 버튼 |
-| `LCDPanel.swift` | 회색 LCD 화면 부품 |
-| `BarGaugeView.swift` | 막대 게이지 |
-| `SevenSegmentView.swift` | 7세그먼트 숫자 |
-| `TimeSettingView.swift` | 시간 설정 팝업 |
-| `AppIcon.swift` | 앱 아이콘 (빌드할 때 코드로 그려서 만든다) |
-
-화면 디자인을 이미지로 확인하려면 `swift run LCDTimer --snapshot snapshots`를 실행하세요.
 
 ## 라이선스
 
